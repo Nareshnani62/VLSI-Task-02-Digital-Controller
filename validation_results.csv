@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (T08),1,1,PASS,16_record_simulation
+T02,Unknown input (X),X,X,PASS,Unknown_input_test
+T03,High impedance input (Z),X,X,PASS,High_impedance_test
